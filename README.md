@@ -1,55 +1,48 @@
+<div align="center">
+
+# Kay Yan
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/intro-light.svg">
+  <img alt="Hi, I'm Kay. CS student at Queen's. I ship apps, APIs, and AI tools. I built a grocery bot. I know, I am poor 😭 Down to talk about AI, badminton, or League." src="./assets/intro-light.svg" width="430">
+</picture>
+
+</div>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MikuMikuMe/MikuMikuMe/output/profile-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MikuMikuMe/MikuMikuMe/output/profile-snake.svg">
-    <img alt="Animated contribution activity snake showing my GitHub work over time" src="https://raw.githubusercontent.com/MikuMikuMe/MikuMikuMe/output/profile-snake.svg" width="800">
+    <img alt="Animated contribution activity snake showing GitHub commits over time" src="https://raw.githubusercontent.com/MikuMikuMe/MikuMikuMe/output/profile-snake.svg" width="800">
   </picture>
 </p>
 
-<p align="center"><sub>Contribution activity, refreshed automatically by GitHub Actions.</sub></p>
+<p align="center"><sub>The snake tracks my commits. GitHub Actions feeds it daily.</sub></p>
 
-<div align="center">
+## What I build
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=20&duration=2800&pause=1200&color=0284C7&center=true&vCenter=true&width=800&lines=The+purpose+of+computing+is+insight%2C+not+numbers.;Failure+modes+are+where+the+plot+thickens." alt="Animated profile introduction about insight over numbers and reading failure modes." />
+I build across the stack. Lately that means web and Android apps, Cloudflare Workers, grocery-deal automation, and agent evals.
 
+### Recent projects
 
-# Kay Yan
-### I like building things at a production level, asking better questions, and seeing what breaks.
+- [border-ledger](https://github.com/MikuMikuMe/border-ledger) tracks cross-border spending, budgets, bills, and investments across currencies on web (React, TypeScript) and Android (React Native, Kotlin), backed by Cloudflare Workers and D1.
+- [grocery-flyer-watcher](https://github.com/MikuMikuMe/grocery-flyer-watcher) watches Kingston store flyers and only sends an email when a flyer changes and has deals worth checking.
+- [Cloudflare-AI-Worker](https://github.com/MikuMikuMe/Cloudflare-AI-Worker) runs OpenAI- and Anthropic-compatible APIs on Cloudflare Workers with a D1-backed chat dashboard, Cloudflare Access auth, and SHA-256 hashed API keys.
+- [Autonomous-Research-System](https://github.com/MikuMikuMe/Autonomous-Research-System) is a multi-agent research pipeline built with FastAPI, React, Docker, and MCP that checks claims inside a sandbox.
 
-`CS @ Queen's` · `LLM training` · `agentic evaluation`
+### Execution Gold at Meituan
 
-</div>
+I interned on Meituan's M17 Foundation Model Team – Agent, working on Execution Gold. It tests candidate agent training data inside a sandbox before letting it anywhere near a model.
 
-```text
-$ ./profile --status
-focus  : AI eval / data flywheels
-latest : Execution Gold @ Meituan
-```
+Agent benchmarks break in plenty of boring ways, so Execution Gold requires 3× execution consistency, saves immutable artifacts, and separates infrastructure failures from actual model bugs. Screening across 15 repository families narrowed 707 SWE-bench candidates down to 666 evaluation slots.
 
-## 🧪 Meituan — Execution Gold
+A selective-distillation pilot showed a 10.53 percentage-point difference. Small sample though, so the paper only treats it as directional evidence.
 
-During my internship on Meituan’s **M17 Foundation Model Team – Agent**, I worked on **Execution Gold**, a sandbox-verified data-admission protocol for agent training.
+## Tools and background
 
-It combines **3× execution consistency**, **immutable artifacts**, and **infrastructure-failure isolation** so training data has to prove it belongs in the flywheel.
+Languages: Python, TypeScript, Java, C, Kotlin, and Bash.
 
-**Scale:** 707 SWE-bench candidates screened across **15 repository families**, yielding **666 evaluation slots**.
+Systems and stack: Docker, Linux, Cloudflare Workers, D1, Azure, React, React Native, and MCP.
 
-<details>
-<summary>📎 Metrics, with receipts</summary>
-
-A selective-distillation pilot showed a **10.53 percentage-point difference** in a small, limited-sample run. The paper treats this as directional evidence—not a universal win. I like my claims reproducible and my confidence intervals attached.
-
-</details>
-
-## 🧰 Tools I actually use
-
-**Languages:** `Python` `Java` `C` `Bash`  
-**Systems:** `Docker` `Linux` `Azure` `MCP`
-
-## 🧭 Earlier chapters
-
-**Meituan** · **Capgemini** · **HELLO COSMOS**
-
-## 🐛 Outside the lab
-
-Anime, board games, and badminton.
+I have also worked at Capgemini and HELLO COSMOS. Outside of coding, I'm mostly into anime, board games, badminton, and League. If you spot a bug or want to talk projects or evals, open an issue and say hi.
